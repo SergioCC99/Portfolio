@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "Diseño de app móvil",
+    "subtitulo": "Interfaz para una aplicación de música personalizada.",
+    "imagen": "/images/app-1.webp",
+    "detalle": "Aplicación móvil diseñada para descubrir nueva música según el estado de ánimo del usuario. El proyecto incluyó investigación de usuarios, diseño de flujo de navegación y desarrollo del prototipo en Figma. Se priorizó una experiencia fluida con colores dinámicos, gestos intuitivos y recomendaciones basadas en IA. Implementación prevista con Vue y Firebase."
+  },
+  {
+    "id": 2,
+    "nombre": "Dashboard web",
+    "subtitulo": "Panel interactivo para visualizar métricas de usuarios.",
+    "imagen": "/images/dash-3.webp",
+    "detalle": "Dashboard desarrollado para una plataforma de análisis de comportamiento digital. Permite visualizar métricas en tiempo real, personalizar filtros y generar reportes descargables. Se trabajó el diseño UX/UI con enfoque en accesibilidad y jerarquía visual. La interfaz fue implementada con Vue 3, Chart.js y TailwindCSS."
+  },
+  {
+    "id": 3,
+    "nombre": "Landing page",
+    "subtitulo": "Página web para portafolio personal de diseñadores.",
+    "imagen": "/images/landing-2.jpg",
+    "detalle": "Landing page desarrollada para presentar proyectos de diseño UX/UI. Se trabajó la arquitectura de información, redacción de contenido y diseño responsivo. El objetivo fue crear una navegación clara y visualmente atractiva, optimizada para SEO y con tiempos de carga rápidos. Construida con HTML5, CSS Grid y animaciones sutiles con Framer Motion."
+  }
+]
